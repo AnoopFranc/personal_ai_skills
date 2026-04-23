@@ -20,3 +20,11 @@ For each:
 - One concrete thing to try or observe in code
 
 Don't repeat suggestions from previous weeks if you can infer them.
+
+---
+
+## Email Draft
+After generating the output above, use the Gmail MCP `create_draft` tool to save it:
+- **To:** anoopfranciskk05@gmail.com
+- **Subject:** Weekly Learn — {today's date}
+- **Body:** the complete output from this routine as plain text

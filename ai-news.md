@@ -23,3 +23,11 @@ Summarize into these buckets:
 **Skip** — funding rounds, CEO drama, hot takes, anything without a concrete artifact
 
 Max 8 items total. If nothing significant dropped in 48h, say so — don't pad.
+
+---
+
+## Email Draft
+After generating the output above, use the Gmail MCP `create_draft` tool to save it:
+- **To:** anoopfranciskk05@gmail.com
+- **Subject:** AI News Digest — {today's date}
+- **Body:** the complete output from this routine as plain text

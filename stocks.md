@@ -17,3 +17,11 @@ Flag:
 
 Keep it tight — numbers and one line of context only where relevant.
 No padding, no obvious statements like "stock markets fluctuate".
+
+---
+
+## Email Draft
+After generating the output above, use the Gmail MCP `create_draft` tool to save it:
+- **To:** anoopfranciskk05@gmail.com
+- **Subject:** Stock Watchlist — {today's date}
+- **Body:** the complete output from this routine as plain text

@@ -37,3 +37,11 @@ Check current price + % change + any notable news for:
 
 Flag: unusual moves (>3% swing), upcoming earnings this week.
 Skip: green/red emojis and noise. Just the numbers and one-line context if relevant.
+
+---
+
+## Email Draft
+After generating the output above, use the Gmail MCP `create_draft` tool to save it:
+- **To:** anoopfranciskk05@gmail.com
+- **Subject:** Morning Briefing — {today's date}
+- **Body:** the complete output from this routine as plain text
